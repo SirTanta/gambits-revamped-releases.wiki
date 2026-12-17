@@ -6,7 +6,7 @@ An add-on update and a hook repair are different jobs. An add-on-only patch does
 - If no matching player patch is listed, use the [Full Installer](Full-Installer) for a release that names your XI Forever version.
 - If XI Forever updated or the checks report missing hooks, follow [Recover Hooks](Recover-Hooks), then [Verify Installation](Verify-Installation).
 
-No separate player patch is linked here. Do not treat a bundle built for a development tree as a patch for a normal player installation.
+The [0.1.5c release](https://github.com/SirTanta/gambits-revamped-releases/releases/tag/v0.1.5c) includes a player patch, "update from 0.1.5b", for a working 0.1.5b install. It changes only the add-on's own files. Check its SHA-256 against the release page first. Do not treat a bundle built for a development tree as a patch for a normal player installation.
 
 **Verification:** Reviewed against the player manual and shipped code or package. This page is not an in-game test record.
 
