@@ -87,6 +87,7 @@
 - [Encounter panel](Encounter-Panel)
 - [More, BG Wiki and References](More-and-References)
 - [Vault changes](Vault-Changes)
+- [Support the project](Support)
 
 Gambits Revamped 0.1.5c has not been played in game on XI Forever v0.4.30.
 
