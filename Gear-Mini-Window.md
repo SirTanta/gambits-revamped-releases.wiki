@@ -4,7 +4,13 @@ Type `/gg` to toggle the small Gear Gambits window. From the player Gear page, *
 
 A switch in this window is still part of the same experimental player Gear Gambits feature.
 
-**Screenshot planned: `ui-gear-mini.png`.** In a fictional profile with sample gear data, open `/gg` and capture the small window without toggling automation.
+![The small Gear window](images/gear-mini-window.webp)
+
+*Screenshot from a 0.1.5 test build (before 0.1.5b), before the v0.4.30 update.*
+
+![The Gear window with Switches, Modes and Sets open](images/gear-mini-window-tall.webp)
+
+*Screenshot from a 0.1.5 test build (before 0.1.5b), before the v0.4.30 update.*
 
 **Verification:** Built and checked in source or local tests; no in-game proof for this specific screen is claimed.
 

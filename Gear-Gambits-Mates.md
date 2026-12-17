@@ -4,7 +4,9 @@ Select a mate and open **Gear Gambits**. The page concerns the sets used in diff
 
 Read the status before assuming a chosen gear setting has reached the engine. This workflow is test-only for this build.
 
-**Screenshot planned: `ui-gear-mate.png`.** Select a fictional mate, open **Gear Gambits**, and capture the tabs and status with sample gear only.
+![A mate's Gear Gambits Live tab: what she wears now and what your gear gives](images/mate-gear-live.webp)
+
+*Screenshot from a 0.1.5 test build (before 0.1.5b), before the v0.4.30 update.*
 
 **Verification:** Built and checked in source or local tests; no in-game proof for this specific screen is claimed.
 

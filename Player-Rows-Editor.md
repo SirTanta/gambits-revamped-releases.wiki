@@ -4,7 +4,9 @@ Select your character in /gambit, then open its Gambits view. Choose the intende
 
 See [Player panel](Player-Panel).
 
-**Screenshot planned: `ui-player-rows-editor.png`.** Open the fictional player job list with Automate off and show the row editor.
+![The player gambit rows editor for a Paladin](images/player-gambit-rows.webp)
+
+*Screenshot from a 0.1.5 test build (before 0.1.5b), before the v0.4.30 update.*
 
 **Verification:** Built and checked in source or local tests; no in-game proof for this specific screen is claimed.
 

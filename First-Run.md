@@ -7,7 +7,9 @@ The first time you open `/gambit`, the add-on can ask **Turn on the default gamb
 
 The add-on records the answer so the question is not shown again for that profile.
 
-**Screenshot planned: `ui-first-run.png`.** Use a fresh fictional test profile. Open `/gambit` and capture the question before choosing either answer.
+![The first-run question at the top, with the squad bar and a mate's Gear Gambits below](images/squad-overview-thf-gear.webp)
+
+*Screenshot from a 0.1.5 test build (before 0.1.5b), before the v0.4.30 update.*
 
 **Verification:** Built and checked in source or local tests; no in-game proof for this specific screen is claimed.
 

@@ -6,7 +6,9 @@ Open `/gambit` and click **Options**. **Squad** includes Refresh. **Look** conta
 
 See [Revamped overrides](Revamped-Overrides) for the four mate overrides.
 
-**Screenshot planned: `ui-options-look.png`.** Open **Options** on a fictional profile. Capture **Look** and the Auto-translate toggle; capture the lower sections separately as ui-options-tools.png.
+![The Options panel with the theme and the four Revamped override switches](images/options-panel.webp)
+
+*Screenshot from a 0.1.5 test build (before 0.1.5b), before the v0.4.30 update.*
 
 **Verification:** Built and checked in source or local tests; no in-game proof for this specific screen is claimed.
 
