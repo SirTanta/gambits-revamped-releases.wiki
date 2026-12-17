@@ -1,0 +1,13 @@
+# Encounter panel
+
+The **Encounter** section appears below the mate's list when the engine reports that your player is inside a battlefield. It is a display, not a control. It can show the battlefield name, boss information, adds, time left and phase if that information is available.
+
+If there is an encounter list for the reported fight, the panel lists its encounter lines. If there is no matching list, the panel says so. This section does not indicate that alliance behavior has been verified.
+
+**Screenshot planned: ui-encounter-panel.png.** In a fictional battlefield test, select a mate and open the Gambit Lists view. Capture the Encounter section only after the engine has reported the battlefield. Do not substitute invented status values for a screenshot.
+
+**Verification:** Built and checked in source or local tests; no in-game proof for this specific screen is claimed.
+
+Gambits Revamped 0.1.5c has not been played in game on XI Forever v0.4.30.
+
+[Latest release](https://github.com/SirTanta/gambits-revamped-releases/releases/latest) | [All releases](https://github.com/SirTanta/gambits-revamped-releases/releases)

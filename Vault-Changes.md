@@ -1,0 +1,13 @@
+# Vault changes
+
+The optional vault feature is off by default. `/gambit vault open` opens **Vault changes** when the module is available. Configure the vault separately before trying a sync. Review pending entries before accepting any changes; a pending entry is not an active rule.
+
+This page covers the existing optional window, not an AI feature. Use only a fictional test vault for screenshots and dry runs.
+
+**Screenshot planned: `ui-vault-changes.png`.** On a fictional profile using a fictional vault, type `/gambit vault open` and capture the optional window. Do not accept a pending edit during capture.
+
+**Verification:** Built and checked in source or local tests; no in-game proof for this specific screen is claimed.
+
+Gambits Revamped 0.1.5c has not been played in game on XI Forever v0.4.30.
+
+[Latest release](https://github.com/SirTanta/gambits-revamped-releases/releases/latest) | [All releases](https://github.com/SirTanta/gambits-revamped-releases/releases)

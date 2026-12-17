@@ -1,0 +1,33 @@
+# Corsair mate Gambits (COR)
+
+Open /gambit, pick a Corsair mate and open **Gambits**. If the mate has a list available, use the Starter, Standard or Full tier shown for that job. Opening a tier does not activate it. See [Mate Gambit editor](Mate-Gambit-Editor) for ordering rows, choosing a condition and action, saving and reading the saved state.
+
+## Examples in the documented job list
+
+These are examples from the job list, not a promise that the same rows are visible at every level or tier. Check the in-game picker for what this mate can use.
+
+**Abilities**
+
+- Beast Roll
+- Chaos Roll
+
+**Magic**
+
+- Cure (best) : level 18 (/WHM)
+
+**Movement**
+
+- Back off to a safe spot
+- Hold
+
+**Weapon skills**
+
+- Weapon skill (best)
+
+**Screenshot planned: `ui-gambits-cor.png`.** Open /gambit on a fictional profile, choose a Corsair mate and capture the Gambits tab as shown. Do not activate or edit a rule just to take the screenshot.
+
+**Verification:** Built and checked in source or local tests; no in-game proof for this specific screen is claimed.
+
+Gambits Revamped 0.1.5c has not been played in game on XI Forever v0.4.30.
+
+[Latest release](https://github.com/SirTanta/gambits-revamped-releases/releases/latest) | [All releases](https://github.com/SirTanta/gambits-revamped-releases/releases)
