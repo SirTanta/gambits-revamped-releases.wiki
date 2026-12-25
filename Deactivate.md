@@ -1,3 +1,5 @@
+> **This page is about the older, separate Gambits Revamped (up to 0.1.5d, for XI Forever up to v0.4.30).** It does not fit v0.5.0 or v0.5.7. The current GambitsRevamped is a tab in [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases/releases). Read **[The squad bar](The-squad-bar)** instead.
+
 # Deactivate
 
 Choose Deactivate Gambits Revamped to request handback. Read the result first. The add-on restores remembered controls after confirmation; a partial or missing reply is not confirmation.

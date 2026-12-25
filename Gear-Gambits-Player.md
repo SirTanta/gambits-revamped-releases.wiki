@@ -1,3 +1,5 @@
+> **This page is about the older, separate Gambits Revamped (up to 0.1.5d, for XI Forever up to v0.4.30).** It does not fit v0.5.0 or v0.5.7. The current GambitsRevamped is a tab in [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases/releases). Read **[My gear](My-gear)** instead.
+
 # Gear Gambits for your character
 
 On your character's page, open **Gear Gambits**. The player feature is experimental and off by default. It can be turned on from the Gear page or **Options > Experimental > Gear Gambits**. The **Live** and **Editor** tabs show separate views when the page has your character's data.

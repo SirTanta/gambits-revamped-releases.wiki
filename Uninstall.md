@@ -1,3 +1,5 @@
+> **This page is about the older, separate Gambits Revamped (up to 0.1.5d, for XI Forever up to v0.4.30).** It does not fit v0.5.0 or v0.5.7. The current GambitsRevamped is a tab in [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases/releases). Read **[Install and Rollback](Install)** instead.
+
 # Uninstall the Server Startup Entry
 
 The uninstall command is intentionally narrower than [Restore](Restore). It backs up `server/modules/init.txt` and removes recognized Gambits Revamped startup entries. It leaves the installed files, hook changes, Ashita load line, and launcher setting in place.

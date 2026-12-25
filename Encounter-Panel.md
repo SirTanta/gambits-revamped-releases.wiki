@@ -1,3 +1,5 @@
+> **This page is about the older, separate Gambits Revamped (up to 0.1.5d, for XI Forever up to v0.4.30).** It does not fit v0.5.0 or v0.5.7. The current GambitsRevamped is a tab in [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases/releases). Read **[Gambit rows and Status](Gambit-rows-and-Status)** instead.
+
 # Encounter panel
 
 The **Encounter** section appears below the mate's list when the engine reports that your player is inside a battlefield. It is a display, not a control. It can show the battlefield name, boss information, adds, time left and phase if that information is available.

@@ -1,3 +1,5 @@
+> **This page is about the older, separate Gambits Revamped (up to 0.1.5d, for XI Forever up to v0.4.30).** It does not fit v0.5.0 or v0.5.7. The current GambitsRevamped is a tab in [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases/releases). Read **[The squad bar](The-squad-bar)** instead.
+
 # Pause and resume controls
 
 The **XI Forever Gambits: ON/OFF** and **Squad actions: ON/OFF** buttons display the state the add-on tracks. Press the first to toggle its pause request; press **Squad actions** to request a change to the stock-managed mates' action switches. This page describes the Gambits Revamped controls, not whether stock commands always succeed.

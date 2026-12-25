@@ -16,6 +16,19 @@ For XI Forever Offline **v0.5.0** and **v0.5.7** (TantaSuite 0.1.8 was tried the
 
 *A drawing with made-up mates, not a picture from the game.*
 
+## TantaSuite, all in one, and every add-on
+
+**[Download TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases/releases).** One file with all six add-ons, and you choose which ones you install. How to install it, and the way back: [the TantaSuite wiki](https://github.com/SirTanta/tantasuite-releases/wiki).
+
+| Add-on | What it is for | Its page | Its wiki |
+|---|---|---|---|
+| **GambitsRevamped** | Tell each mate what to do and when. Gear sets are in here too | [page](https://github.com/SirTanta/gambits-revamped-releases) | [wiki](https://github.com/SirTanta/gambits-revamped-releases/wiki) |
+| **SquadsRevamped** | Call, dismiss, recall, and saved squads | [page](https://github.com/SirTanta/squads-revamped-releases) | [wiki](https://github.com/SirTanta/squads-revamped-releases/wiki) |
+| **CampRevamped** | Pick a spot. Your mates hold it, pull, fight and rest | [page](https://github.com/SirTanta/camp-revamped-releases) | [wiki](https://github.com/SirTanta/camp-revamped-releases/wiki) |
+| **Wayfarers (preview)** | Meet the other adventurers of your world and ask them along | [page](https://github.com/SirTanta/wayfarers-releases) | [wiki](https://github.com/SirTanta/wayfarers-releases/wiki) |
+| **Tactician** | What a monster is weak to, and lines to match | [page](https://github.com/SirTanta/tantatac-releases) | [wiki](https://github.com/SirTanta/tantatac-releases/wiki) |
+| **AP XI Radar** | Nearby monsters, hunts, timers and spawn alerts | [page](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) | [wiki](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) |
+
 ## What it is
 
 GambitsRevamped lets you write what each mate of your squad does, in short lines. A gambit is one line: who it is about, when it applies, and what to do. "Ally under 50% HP: Cure." Your mate reads the list from the top and does the first line that fits. Gear for your mates and for your own character is in the same tab.
@@ -53,6 +66,8 @@ I play XI Forever Offline myself and just wanted to do my own thing and have the
 
 ## Good to know
 
+- **Sneak Attack and Trick Attack:** how they work together still has bugs. I am working on them.
+- **With Camp:** how your mates behave at a camp still has bugs. I am working on them.
 - **OFF means never.** A line that is OFF does nothing, whatever else is true.
 - **Your character is yours.** I never move, target or engage your own character for you.
 - **Your mates go back when you say so.** Stop, or unload GambitsRevamped, and XI Forever plays them again.
@@ -69,13 +84,6 @@ I play XI Forever Offline myself and just wanted to do my own thing and have the
 7. Then play testing in the game.
 
 What this version has really passed is on the page [Verification](https://github.com/SirTanta/tantasuite-releases/wiki/Verification) of the TantaSuite wiki.
-
-## Part of TantaSuite
-
-GambitsRevamped is one tab in TantaSuite, a window with all my add-ons for XI Forever Offline.
-
-- [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases)
-- [The TantaSuite wiki](https://github.com/SirTanta/tantasuite-releases/wiki)
 
 ## One person
 

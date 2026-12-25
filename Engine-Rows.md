@@ -1,3 +1,5 @@
+> **This page is about the older, separate Gambits Revamped (up to 0.1.5d, for XI Forever up to v0.4.30).** It does not fit v0.5.0 or v0.5.7. The current GambitsRevamped is a tab in [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases/releases). Read **[Gambit rows and Status](Gambit-rows-and-Status)** instead.
+
 # Engine Rows
 
 Select a mate, then click the **Gambit rows** toolbar control when it is available. This alternate mate-only page shows engine rows, levels and Stop. Use the **Gambit Lists** toggle to return to the list editor. It is not an alternate view for your own character or the General page.

@@ -1,3 +1,5 @@
+> **This page is about the older, separate Gambits Revamped (up to 0.1.5d, for XI Forever up to v0.4.30).** It does not fit v0.5.0 or v0.5.7. The current GambitsRevamped is a tab in [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases/releases). Read **[A mate's list](A-mates-list)** instead.
+
 # Beastmaster mate Gambits (BST)
 
 Open /gambit, pick a Beastmaster mate and open **Gambits**. If the mate has a list available, use the Starter, Standard or Full tier shown for that job. Opening a tier does not activate it. See [Mate Gambit editor](Mate-Gambit-Editor) for ordering rows, choosing a condition and action, saving and reading the saved state.

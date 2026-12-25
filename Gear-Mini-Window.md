@@ -1,3 +1,5 @@
+> **This page is about the older, separate Gambits Revamped (up to 0.1.5d, for XI Forever up to v0.4.30).** It does not fit v0.5.0 or v0.5.7. The current GambitsRevamped is a tab in [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases/releases). Read **[My gear](My-gear)** instead.
+
 # Gear mini window
 
 Type `/gg` to toggle the small Gear Gambits window. From the player Gear page, **Open mini window** or **Close mini window** toggles the same view when available. It shows quick-access gear switches and sets.

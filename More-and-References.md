@@ -1,3 +1,5 @@
+> **This page is about the older, separate Gambits Revamped (up to 0.1.5d, for XI Forever up to v0.4.30).** It does not fit v0.5.0 or v0.5.7. The current GambitsRevamped is a tab in [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases/releases). Read **[A mate's list](A-mates-list)** instead.
+
 # More, BG Wiki and References
 
 On a mate's editor page, open **More** to find the controls available for the current list, such as **Apply live**, refresh and display options. **Apply live** affects when Save sends changes to the engine. With it off, read the file-only status and do not assume the engine is using the draft.
