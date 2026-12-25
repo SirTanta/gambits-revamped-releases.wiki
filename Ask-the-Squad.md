@@ -1,15 +1,22 @@
 # Ask the squad
 
-Activate Gambits Revamped first. **Ask** opens the shared request window when all mates currently out are Active. You can also type `/gambit ask`. If the button is grey, read its tooltip. A mixed group is not treated as active for this feature.
+![Ask the squad](media/gambits-ask.gif)
 
-Choose a visible request, such as Sneak, Invisible or Haste, from the panel. A request is not a guarantee that a suitable mate is available or can act.
+*A drawing with made-up mates, not a picture from the game.*
 
-![The Ask the squad window](images/ask-the-squad.webp)
+**Ask** in the squad bar opens a page with buttons for what you may need from your mates: a cure, a buff, a status cure, a Raise, a Teleport. What is offered depends on who is with you.
 
-*Screenshot from a 0.1.5 test build (before 0.1.5b), before the v0.4.30 update.*
+1. Everybody who is out has to be **Active**. Until then the button is grey.
+2. Press what you need.
+3. Beside the buttons you see who does it, and why the others do not: not learned, not enough MP, still recasting, too far away, busy, or the line for it is OFF.
+4. **< Back** returns to your lists.
 
-**Verification:** Selected requests such as Sneak, Invisible and Protect were played on v0.4.29 with 0.1.5b. Squad orders and the list of available requests are not all play-tested.
+The mate does it as soon as it can. If you press several, they wait their turn.
 
-Gambits Revamped 0.1.5c has not been played in game on XI Forever v0.4.30.
+**Attack my target** and **Stop** are grey here. They are orders of XI Forever: type `!squad attack` or `!squad stop`.
 
-[Latest release](https://github.com/SirTanta/gambits-revamped-releases/releases/latest) | [All releases](https://github.com/SirTanta/gambits-revamped-releases/releases)
+The Tactician add-on can open this page for you too.
+
+## In party chat
+
+You can also type what you want in party chat, for example "haste me". TantaSuite then picks a mate who can do it. A mate whose line for that spell you switched OFF is not picked. A line that is OFF from the start, and that you never touched, does not stop a request.

@@ -1,23 +1,37 @@
 # Troubleshooting
 
-| What you see | What to check |
-| --- | --- |
-| Installer refuses a version or file | Stop and verify the matching release and exact game folder. If it reports an unfamiliar hook, keep the file and capture the refusal. Do not force the install. |
-| Installer reports a damaged package | Read the [SHA-256 instructions](Downloads), re-download if needed, and extract the whole package without changing its line endings. |
-| Installer says something is still running | Close the named launcher, game, or server processes before retrying. |
-| `/gambit` does not open | Check the add-on load, then use `/addon load GambitsRevamped` and read any chat error. `/gambit errors` can help when the add-on is loaded. |
-| Window opens, but no mate acts | Confirm the intended mate is Active, the row is on and eligible, and a required target is present. Read **Why she did not act** on Status. |
-| Saved rows seem missing | Reopen the intended mate and job list, and check whether Save was confirmed. Avoid assuming a view change deleted the saved file. |
-| The game updated and the window is still there | Run [Verify Installation](Verify-Installation), then [Recover Hooks](Recover-Hooks) if necessary. |
+## A mate does nothing
 
-## v0.4.30 returns to Ready to Play
+1. Does it say **Active**? **Ready** means XI Forever plays that mate. Press Activate.
+2. Open **Status**. It names the lines that were passed over, and why.
+3. Is the line ON, and the mate high enough, with enough MP?
+4. Is there a red line **Let them act**? Press it once.
+5. Is it a New mate? Classic mates and Trusts stay with XI Forever.
 
-A game-data download that is actively progressing is different from a check that finishes and returns to Ready without starting the server. The read-only symptom check is `logs/launcher.log`. If the launcher reports an older client, finishes checking, and returns to Ready without updating it, do not assume more waiting or a Gambits Revamped re-install will resolve it. Preserve the log for the appropriate support channel, and remove private details.
+## A mate does not go to the right place
 
-Screenshot placeholder: `launcher-ready-loop.png`. If the issue can be reproduced safely, capture only the relevant sanitized status and log lines; do not include accounts or machine paths.
+Somebody else may have the walking. The tab says who. See [Where mates stand](Where-mates-stand).
 
-**Verification:** Based on the player manual, installer checks and reported test limitations. Do not treat a listed item as played in game.
+## A weapon skill does not come
 
-Gambits Revamped 0.1.5c has not been played in game on XI Forever v0.4.30.
+It may wait for the tank to hold the monster, or for a partner in a skillchain. Status says so.
 
-[Latest release](https://github.com/SirTanta/gambits-revamped-releases/releases/latest) | [All releases](https://github.com/SirTanta/gambits-revamped-releases/releases)
+## Messages
+
+| Message | What it means |
+|---|---|
+| "Activating..." | I asked the server. The answer follows |
+| "Stopping..." | The mates are being given back. The end is said when it is done |
+| "The server did not answer." | XI Forever still plays the mate. Try again |
+| "The server part of Gambits does not answer." | Press Options, then Refresh. If it stays, close the game and press PLAY again |
+| "Reading her gambits..." | The list is on its way |
+| "... cannot go to the place of a gambit" | Another add-on has the walking, or the game refused the walk |
+| "Your settings for Gambits cannot be read" | The file is damaged. I start with the defaults and save nothing over it |
+
+## The quick way out
+
+Type `/suite safe`. Every add-on is unloaded and XI Forever has your mates again.
+
+## Report a problem
+
+**Options**, **Report a problem**, or open an issue: https://github.com/SirTanta/tantasuite-releases/issues. A **Debug report** beside it helps me a lot. Please read it before you send it: it has character names in it.
